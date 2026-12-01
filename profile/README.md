@@ -16,7 +16,7 @@ MEVI는 AI·데이터·소프트웨어를 활용해 실제로 사용할 수 있�
 해외 대학 단기 프로그램을 탐색하고, 조건에 맞는 프로그램을 비교하며,
 프로그램 전후의 여행까지 함께 계획할 수 있도록 돕는 서비스입니다.
 
-공개 베타를 열었습니다: <https://campusscanner.onrender.com>
+공개 베타를 열었습니다: <https://campusscanner.com>
 
 ### SwapStay
 
